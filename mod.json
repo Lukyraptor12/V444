@@ -1,0 +1,14 @@
+{
+    "geode": "6.2.0",
+    "gd": { "android": "2.2091" },
+    "id": "tunombre.rtx-shaders",
+    "name": "RTX Shaders",
+    "version": "v1.0.0",
+    "developer": "TuNombre",
+    "description": "Bloom, color vivo y vineta en todo el juego.",
+    "settings": {
+        "enabled": { "name": "Activar", "type": "bool", "default": true },
+        "bloom": { "name": "Bloom", "type": "float", "default": 0.7, "min": 0.0, "max": 2.0 },
+        "saturation": { "name": "Saturacion", "type": "float", "default": 1.2, "min": 0.0, "max": 2.0 }
+    }
+}
