@@ -1,5 +1,5 @@
 #include <Geode/Geode.hpp>
-#include <Geode/modify/CCNode.hpp>
+#include <Geode/modify/CCScene.hpp>
 
 using namespace geode::prelude;
 
@@ -104,9 +104,9 @@ static void applyEffect() {
     glBindBuffer(GL_ARRAY_BUFFER, buffer);
 }
 
-class $modify(CCNode) {
+class $modify(CCScene) {
     void visit() {
-        CCNode::visit();
-        if (this == CCDirector::get()->getRunningScene()) applyEffect();
+        CCScene::visit();
+        applyEffect();
     }
 };
